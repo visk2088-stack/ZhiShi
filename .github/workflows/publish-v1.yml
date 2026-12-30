@@ -1,0 +1,41 @@
+name: Publish ZhiShi v1.0.0
+on:
+  push:
+    branches: ['release/v1.0.0']
+    paths: ['dist/**', '.github/workflows/publish-v1.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'visk2088-stack/ZhiShi'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      SOURCE_COMMIT: 19b0ad5cfbad9ab95a73b9ecf3261e097fa74280
+    steps:
+      - name: Verify the signed builds and source archive
+        run: |
+          set -euo pipefail
+          git init --quiet
+          git fetch --quiet --depth=2 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout --quiet --detach FETCH_HEAD
+          test "$(git rev-parse HEAD^)" = "$SOURCE_COMMIT"
+          cd dist
+          sha256sum --check --strict SHA256SUMS.txt
+          python3 -c 'import os, zipfile; z = zipfile.ZipFile("ZhiShi-v1.0.0-SourceCode.zip"); assert z.comment.decode() == os.environ["SOURCE_COMMIT"] and z.testzip() is None'
+
+      - name: Publish the release against the source commit
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v1.0.0 \
+            --repo "$GITHUB_REPOSITORY" --target "$SOURCE_COMMIT" \
+            --title '知时 ZhiShi v1.0.0 · 离线专注计时器' \
+            --notes-file RELEASE.md \
+            ZhiShi-v1.0.0-Universal-Android15Plus-release.apk \
+            ZhiShi-v1.0.0-Xiaomi14-HyperOS4-release.apk \
+            ZhiShi-v1.0.0-SourceCode.zip SHA256SUMS.txt

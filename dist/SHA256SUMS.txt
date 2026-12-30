@@ -1,0 +1,3 @@
+660e410b2198adcc4a387166fd01ff7a2b95d4b18ef1d7ef6ae972038570524d  ZhiShi-v1.0.0-SourceCode.zip
+e8882f13d51ee611bacdd722a219b7ff3c4b59d64cddb7a7c4dcf3980bc37bc5  ZhiShi-v1.0.0-Universal-Android15Plus-release.apk
+c6ce9c3085101a615f2101b8e8df586564c982256a1b0229cda4d7fb087b7f82  ZhiShi-v1.0.0-Xiaomi14-HyperOS4-release.apk
