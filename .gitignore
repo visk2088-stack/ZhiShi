@@ -1,0 +1,33 @@
+# Local Android SDK, Gradle and IDE state
+local.properties
+.gradle/
+.kotlin/
+.idea/
+*.iml
+**/build/
+.externalNativeBuild/
+.cxx/
+captures/
+.DS_Store
+Thumbs.db
+
+# Signing material, machine settings and local exports
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.der
+signing.properties
+key.properties
+.env
+.env.*
+*.apk
+*.aab
+*.apks
+*.zip
+*.log
+*.hprof
+/release/
+/docs/screenshots/

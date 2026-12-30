@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tomato_stat"
+        android:shortcutId="start_25"
+        android:shortcutLongLabel="@string/shortcut_start_25_long"
+        android:shortcutShortLabel="@string/shortcut_start_25_short">
+        <intent
+            android:action="com.tomatofocus.hyper.ACTION_START_25"
+            android:targetClass="com.tomatofocus.hyper.app.MainActivity"
+            android:targetPackage="com.tomatofocus.hyper" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tomato_stat"
+        android:shortcutId="start_stopwatch"
+        android:shortcutLongLabel="@string/shortcut_stopwatch_long"
+        android:shortcutShortLabel="@string/shortcut_stopwatch_short">
+        <intent
+            android:action="com.tomatofocus.hyper.ACTION_START_STOPWATCH"
+            android:targetClass="com.tomatofocus.hyper.app.MainActivity"
+            android:targetPackage="com.tomatofocus.hyper" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_tomato_stat"
+        android:shortcutId="open_stats"
+        android:shortcutLongLabel="@string/shortcut_stats_long"
+        android:shortcutShortLabel="@string/shortcut_stats_short">
+        <intent
+            android:action="com.tomatofocus.hyper.ACTION_OPEN_STATS"
+            android:targetClass="com.tomatofocus.hyper.app.MainActivity"
+            android:targetPackage="com.tomatofocus.hyper" />
+    </shortcut>
+</shortcuts>

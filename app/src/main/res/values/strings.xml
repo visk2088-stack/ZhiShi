@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">知时</string>
+    <string name="a11y_service_label">知时 · 专注守护</string>
+    <string name="a11y_description">仅用于识别当前前台应用包名，在专注期间守护并拦截非白名单应用、记录学习时长。不会读取任何屏幕文字或个人内容，应用完全离线运行。</string>
+    <string name="a11y_summary">专注期间守护并锁定非白名单应用</string>
+    <string name="tile_label">知时专注</string>
+    <string name="widget_timer_label">知时 · 专注计时</string>
+    <string name="widget_stats_label">知时 · 今日统计</string>
+    <string name="shortcut_start_25_short">25 分钟专注</string>
+    <string name="shortcut_start_25_long">开始 25 分钟专注</string>
+    <string name="shortcut_stopwatch_short">开始正计时</string>
+    <string name="shortcut_stopwatch_long">开始正计时学习</string>
+    <string name="shortcut_stats_short">今日统计</string>
+    <string name="shortcut_stats_long">查看今日学习统计</string>
+</resources>

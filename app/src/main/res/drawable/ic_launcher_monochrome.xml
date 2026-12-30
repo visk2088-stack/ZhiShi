@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Full clock ring (r=21) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,33 A21,21 0 1,1 53.99,33 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FF000000" />
+    <!-- Four cardinal tick marks -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36 L54,39 M54,69 L54,72 M36,54 L39,54 M69,54 L72,54"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+    <!-- Central hourglass silhouette -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M47,44 L61,44 M47,64 L61,64 M48,44 C48,50.5 52.8,52.5 54,54 C55.2,52.5 60,50.5 60,44 M48,64 C48,57.5 52.8,55.5 54,54 C55.2,55.5 60,57.5 60,64"
+        android:strokeWidth="2.1"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Flowing sand droplet & lower pool -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M54,56 m-1.3,0 a1.3,1.3 0,1 1,2.6 0 a1.3,1.3 0,1 1,-2.6 0" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M50,62.4 C51.4,60 52.8,59.2 54,59.2 C55.2,59.2 56.6,60 58,62.4 Z" />
+    <!-- Small top-left four-point star -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M37.5,31.5 L38.5,34.3 L41.3,35.3 L38.5,36.3 L37.5,39.1 L36.5,36.3 L33.7,35.3 L36.5,34.3 Z" />
+</vector>
